@@ -8,29 +8,19 @@
 
 </div>
 
-<br/>
+```text
+PS C:\Users\eli> elifetch
 
-<table>
-  <tr>
-    <td width="62%" valign="top">
-      <sub><b>SOBRE MÍ</b></sub>
-      <h3>Construyendo proyectos que suman valor.</h3>
-      <p>
-        Soy estudiante de la <b>Tecnicatura Superior en Desarrollo de Software</b>. Me apasiona el desarrollo web y disfruto crear proyectos que me permitan seguir aprendiendo y mejorando mis habilidades, tanto en mi formación académica como de manera personal.
-      </p>
-      <sub>🟢 <i>Abierta a aprender y colaborar en nuevos proyectos</i></sub>
-    </td>
-    <td width="38%" valign="top">
-      <sub><b>ENFOQUE</b></sub>
-      <br/><br/>
-      🎯 <b>Siempre aprendiendo</b><br/>
-      <sub>Buenas prácticas y nuevas tecnologías</sub>
-      <br/><br/>
-      ⭐ <b>Pasión por el código</b><br/>
-      <sub>Desarrollo Web · C# · .NET</sub>
-    </td>
-  </tr>
-</table>
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀   ~>> EliFetch
+⠀⠀⠀⠀⠀⠀⠀⣠⣶⣿⣿⣿⣿⣷⣦⡀⠀⠀⠀⠀⠀⠀   ──────────────────────────────────────────
+⠀⠀⠀⣤⣤⢀⢰⣿⣿⣿⣿⣿⣿⣿⣿⡗⡀⣤⣤⡄⠀⠀   👤 Nombre   : Eliana Neira
+⠀⠀⢀⣿⣿⣬⣼⡟⢿⠻⠟⡿⠻⡟⢿⣧⢥⣿⣿⣇⠀⠀   🎓 Carrera  : Tec. Sup. Desarrollo de Software
+⠀⠀⢸⣿⣿⣿⣿⡇⢰⡆⠀⠀⢰⡆⢸⣿⢸⣿⣿⣿⠀⠀   💻 Enfoque  : Desarrollo Web · C# · .NET
+⠀⠀⣿⣿⣿⡇⠛⠃⣀⣀⣀⣀⣀⣀⠘⠛⠀⣿⣿⣿⡇⠀   🗄️ Datos    : SQL Server
+⠀⢸⣿⣿⣿⠀⠀⠀⢰⣶⢠⡄⣶⡆⠀⠀⠀⢸⣿⣿⣿⠀   🛠️ Tools    : Git · GitHub · VS Code · VS
+⠀⢺⣿⣿⠋⠀⠀⠀⢸⣿⣿⣿⣿⡇⠀⠀⠀⠈⢻⣿⣿⠂   🌱 Estado   : Aprendiendo y creando proyectos
+⠀⠐⠛⠁⠀⠀⠀⠀⠈⠉⠉⠉⠉⠁⠀⠀⠀⠀⠀⠙⠓⠀   💬 Contacto : neiraeliana2406@gmail.com
+```
 
 <br/>
 
